@@ -1,0 +1,27 @@
+PASS 1 - Nome vazio
+PASS 2 - Nome curto
+PASS 3 - Nome longo
+PASS 4 - Nome sem letras
+PASS 5 - Separador inválido
+PASS 6 - Nome acentuado e trim
+PASS 7 - Classes Guerreiro, Mago, Arqueiro
+PASS 8 - Todas as classes podem ser salvas
+PASS 9 - Estado inicial: nível 1, XP 0
+PASS 10 - Não permite responder antes da introdução
+PASS 11 - Três alternativas por desafio
+PASS 12 - Sequência de respostas planejada
+PASS 13 - Primeiro erro encerra a jornada
+PASS 14 - Primeiro acerto: XP 50, nível 1
+PASS 15 - Escolha repetida não concede XP
+PASS 16 - Desafio futuro bloqueado
+PASS 17 - Alternativa inválida não provoca derrota
+PASS 18 - Segundo acerto: XP 125, ainda nível 1
+PASS 19 - Terceiro acerto: XP 225, nível 2, barra cheia
+PASS 20 - Progresso da barra baseado no XP
+PASS 21 - Final não permite XP extra
+PASS 22 - Todas as alternativas erradas do desafio 1 causam derrota
+PASS 23 - Todas as alternativas erradas do desafio 2 causam derrota
+PASS 24 - Todas as alternativas erradas do desafio 3 causam derrota
+PASS 25 - Serialização de todos os estados
+PASS 26 - Dados corrompidos, antigos ou incoerentes são rejeitados
+TOTAL: 26 testes aprovados (Kotlin/JVM; sem Android).
